@@ -205,8 +205,4 @@ Trained model files: `lr.pkl`, `rf.pkl`, `xgb.pkl`, `lgb.pkl`
 ---
 
 ## References
-
-- Wan et al. (2020). Addressing cold-start in recommendation with attribute-based product description.
-- Rendle et al. (2010). Factorizing Personalized Markov Chains for next-basket recommendation. *WWW 2010*.
-- Yu et al. (2016). A dynamic recurrent model for next basket recommendation. *SIGIR 2016*.
 - Instacart Kaggle Competition (2017): https://www.kaggle.com/c/instacart-market-basket-analysis
